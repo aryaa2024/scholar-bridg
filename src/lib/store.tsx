@@ -799,8 +799,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     reviewApplicationDocument, verifyProvider, suspendScholarship, reportContent, resolveReport, resetDemo,
   };
 
-  if (!hydrated) return null;
-
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
 }
 

@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { calculateMatch, mandatoryStats, ageFromBirthDate } from '@/lib/matching';
 
+export const runtime = 'edge';
+
 /**
  * API /api/v1 — Kontrak PRD v1.2 (mode Supabase).
  * Autentikasi: Authorization: Bearer <Supabase JWT>

@@ -255,12 +255,13 @@ html, body {
 /* =========================================================================
    5. MOTION SYSTEM: STAGGER, OPEN/EXIT, MORPH PILL, ACCORDION, SWITCH
    ========================================================================= */
-[data-stagger] { opacity: 0; transform: translateY(22px) scale(0.97); }
 .stagger-ready [data-stagger] {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-  transition: opacity 420ms var(--ease-spring), transform 460ms var(--ease-spring);
-  transition-delay: calc(var(--stagger-i, 0) * 55ms);
+  animation: staggerIn 460ms var(--ease-spring) both;
+  animation-delay: calc(var(--stagger-i, 0) * 55ms);
+}
+@keyframes staggerIn {
+  from { opacity: 0; transform: translateY(22px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 .screen-open { animation: screenOpen 360ms var(--ease-spring) forwards; }
 @keyframes screenOpen {

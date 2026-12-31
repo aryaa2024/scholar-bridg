@@ -132,7 +132,7 @@ export default function AuthPage() {
               <div className="text-[11px] text-white/80">Skor kecocokan otomatis</div>
             </div>
             <div className="rounded-2xl border border-white/20 bg-white/12 px-4 py-2.5">
-              <div className="font-display text-lg font-bold tabular-nums text-skybrand">4 Beasiswa</div>
+              <div className="font-display text-lg font-bold tabular-nums text-skybrand">5 Beasiswa</div>
               <div className="text-[11px] text-white/80">Aktif di Jakarta · 2027</div>
             </div>
           </div>
